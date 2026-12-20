@@ -1,0 +1,5 @@
+*.bsl -text linguist-language=1C-Enterprise
+*.xml -text
+*.md text eol=lf
+*.dt binary
+*.docx binary

@@ -1,0 +1,189 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="КнопкаНовыйЭтап" id="100">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.НовыйЭтап</CommandName>
+				<ExtendedTooltip name="КнопкаНовыйЭтапРасширеннаяПодсказка" id="104"/>
+			</Button>
+			<Button name="КнопкаКвитанция" id="101">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.Квитанция</CommandName>
+				<ExtendedTooltip name="КнопкаКвитанцияРасширеннаяПодсказка" id="105"/>
+			</Button>
+			<Button name="КнопкаСоздатьРемонт" id="102">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.СоздатьРемонт</CommandName>
+				<ExtendedTooltip name="КнопкаСоздатьРемонтРасширеннаяПодсказка" id="106"/>
+			</Button>
+			<Button name="КнопкаСоздатьВыдачу" id="103">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.СоздатьВыдачу</CommandName>
+				<ExtendedTooltip name="КнопкаСоздатьВыдачуРасширеннаяПодсказка" id="107"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="Реквизиты" id="10">
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="РеквизитыРасширеннаяПодсказка" id="108"/>
+			<ChildItems>
+				<InputField name="Номер" id="1">
+					<DataPath>Объект.Number</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<ContextMenu name="НомерКонтекстноеМеню" id="109"/>
+					<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="110"/>
+				</InputField>
+				<InputField name="Дата" id="2">
+					<DataPath>Объект.Date</DataPath>
+					<ContextMenu name="ДатаКонтекстноеМеню" id="111"/>
+					<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="112"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Заказчик" id="11">
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ЗаказчикРасширеннаяПодсказка" id="113"/>
+			<ChildItems>
+				<InputField name="Клиент" id="3">
+					<DataPath>Объект.Клиент</DataPath>
+					<ContextMenu name="КлиентКонтекстноеМеню" id="114"/>
+					<ExtendedTooltip name="КлиентРасширеннаяПодсказка" id="115"/>
+				</InputField>
+				<InputField name="Статус" id="4">
+					<DataPath>Объект.Статус</DataPath>
+					<ContextMenu name="СтатусКонтекстноеМеню" id="116"/>
+					<ExtendedTooltip name="СтатусРасширеннаяПодсказка" id="117"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Устройство" id="12">
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="УстройствоРасширеннаяПодсказка" id="118"/>
+			<ChildItems>
+				<InputField name="ВидТехники" id="5">
+					<DataPath>Объект.ВидТехники</DataPath>
+					<ContextMenu name="ВидТехникиКонтекстноеМеню" id="119"/>
+					<ExtendedTooltip name="ВидТехникиРасширеннаяПодсказка" id="120"/>
+				</InputField>
+				<InputField name="Производитель" id="6">
+					<DataPath>Объект.Производитель</DataPath>
+					<ContextMenu name="ПроизводительКонтекстноеМеню" id="121"/>
+					<ExtendedTooltip name="ПроизводительРасширеннаяПодсказка" id="122"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Техника" id="13">
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ТехникаРасширеннаяПодсказка" id="123"/>
+			<ChildItems>
+				<InputField name="Модель" id="7">
+					<DataPath>Объект.Модель</DataPath>
+					<ContextMenu name="МодельКонтекстноеМеню" id="124"/>
+					<ExtendedTooltip name="МодельРасширеннаяПодсказка" id="125"/>
+				</InputField>
+				<InputField name="СерийныйНомер" id="8">
+					<DataPath>Объект.СерийныйНомер</DataPath>
+					<ContextMenu name="СерийныйНомерКонтекстноеМеню" id="126"/>
+					<ExtendedTooltip name="СерийныйНомерРасширеннаяПодсказка" id="127"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="Комплектность" id="9">
+			<DataPath>Объект.Комплектность</DataPath>
+			<ContextMenu name="КомплектностьКонтекстноеМеню" id="128"/>
+			<ExtendedTooltip name="КомплектностьРасширеннаяПодсказка" id="129"/>
+		</InputField>
+		<InputField name="ВидимыеПовреждения" id="14">
+			<DataPath>Объект.ВидимыеПовреждения</DataPath>
+			<ContextMenu name="ВидимыеПоврежденияКонтекстноеМеню" id="130"/>
+			<ExtendedTooltip name="ВидимыеПоврежденияРасширеннаяПодсказка" id="131"/>
+		</InputField>
+		<InputField name="Неисправность" id="15">
+			<DataPath>Объект.Неисправность</DataPath>
+			<Height>3</Height>
+			<MultiLine>true</MultiLine>
+			<ContextMenu name="НеисправностьКонтекстноеМеню" id="132"/>
+			<ExtendedTooltip name="НеисправностьРасширеннаяПодсказка" id="133"/>
+		</InputField>
+		<UsualGroup name="Исполнение" id="16">
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ИсполнениеРасширеннаяПодсказка" id="134"/>
+			<ChildItems>
+				<InputField name="Мастер" id="17">
+					<DataPath>Объект.Мастер</DataPath>
+					<ContextMenu name="МастерКонтекстноеМеню" id="135"/>
+					<ExtendedTooltip name="МастерРасширеннаяПодсказка" id="136"/>
+				</InputField>
+				<InputField name="ПлановаяДата" id="18">
+					<DataPath>Объект.ПлановаяДата</DataPath>
+					<ContextMenu name="ПлановаяДатаКонтекстноеМеню" id="137"/>
+					<ExtendedTooltip name="ПлановаяДатаРасширеннаяПодсказка" id="138"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="ПричинаОтмены" id="19">
+			<DataPath>Объект.ПричинаОтмены</DataPath>
+			<ContextMenu name="ПричинаОтменыКонтекстноеМеню" id="139"/>
+			<ExtendedTooltip name="ПричинаОтменыРасширеннаяПодсказка" id="140"/>
+		</InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.ЗаявкаНаРемонт</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="НовыйЭтап" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Следующий этап</v8:content>
+				</v8:item>
+			</Title>
+			<Action>НовыйЭтап</Action>
+		</Command>
+		<Command name="Квитанция" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Квитанция о приёме</v8:content>
+				</v8:item>
+			</Title>
+			<Action>Квитанция</Action>
+		</Command>
+		<Command name="СоздатьРемонт" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Оформить ремонт</v8:content>
+				</v8:item>
+			</Title>
+			<Action>СоздатьРемонт</Action>
+		</Command>
+		<Command name="СоздатьВыдачу" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выдать технику</v8:content>
+				</v8:item>
+			</Title>
+			<Action>СоздатьВыдачу</Action>
+		</Command>
+	</Commands>
+</Form>

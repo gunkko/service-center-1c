@@ -1,0 +1,201 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+		<ChildItems>
+			<Button name="КнопкаЗакончитьРемонт" id="100">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ЗакончитьРемонт</CommandName>
+				<ExtendedTooltip name="КнопкаЗакончитьРемонтРасширеннаяПодсказка" id="104"/>
+			</Button>
+			<Button name="КнопкаСохранитьЧерновик" id="101">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.СохранитьЧерновик</CommandName>
+				<ExtendedTooltip name="КнопкаСохранитьЧерновикРасширеннаяПодсказка" id="105"/>
+			</Button>
+			<Button name="КнопкаОтменитьРемонт" id="102">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ОтменитьРемонт</CommandName>
+				<ExtendedTooltip name="КнопкаОтменитьРемонтРасширеннаяПодсказка" id="106"/>
+			</Button>
+			<Button name="КнопкаАкт" id="103">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.Акт</CommandName>
+				<ExtendedTooltip name="КнопкаАктРасширеннаяПодсказка" id="107"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="Реквизиты" id="10">
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="РеквизитыРасширеннаяПодсказка" id="108"/>
+			<ChildItems>
+				<InputField name="Номер" id="1">
+					<DataPath>Объект.Number</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<ContextMenu name="НомерКонтекстноеМеню" id="109"/>
+					<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="110"/>
+				</InputField>
+				<InputField name="Дата" id="2">
+					<DataPath>Объект.Date</DataPath>
+					<ContextMenu name="ДатаКонтекстноеМеню" id="111"/>
+					<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="112"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ДанныеРемонта" id="11">
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ДанныеРемонтаРасширеннаяПодсказка" id="113"/>
+			<ChildItems>
+				<InputField name="Заявка" id="3">
+					<DataPath>Объект.Заявка</DataPath>
+					<ContextMenu name="ЗаявкаКонтекстноеМеню" id="114"/>
+					<ExtendedTooltip name="ЗаявкаРасширеннаяПодсказка" id="115"/>
+					<Events>
+						<Event name="OnChange">ЗаявкаПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="Мастер" id="4">
+					<DataPath>Объект.Мастер</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<ContextMenu name="МастерКонтекстноеМеню" id="116"/>
+					<ExtendedTooltip name="МастерРасширеннаяПодсказка" id="117"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="Диагностика" id="5">
+			<DataPath>Объект.Диагностика</DataPath>
+			<Height>3</Height>
+			<MultiLine>true</MultiLine>
+			<ContextMenu name="ДиагностикаКонтекстноеМеню" id="118"/>
+			<ExtendedTooltip name="ДиагностикаРасширеннаяПодсказка" id="119"/>
+		</InputField>
+		<Table name="Работы" id="20">
+			<Representation>List</Representation>
+			<DataPath>Объект.Работы</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="РаботыКонтекстноеМеню" id="120"/>
+			<AutoCommandBar name="РаботыКоманднаяПанель" id="21"/>
+			<ExtendedTooltip name="РаботыРасширеннаяПодсказка" id="121"/>
+			<SearchStringAddition name="РаботыСтрокаПоиска" id="122">
+				<AdditionSource>
+					<Item>Работы</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="РаботыСтрокаПоискаКонтекстноеМеню" id="123"/>
+				<ExtendedTooltip name="РаботыСтрокаПоискаРасширеннаяПодсказка" id="124"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="РаботыСостояниеПросмотра" id="125">
+				<AdditionSource>
+					<Item>Работы</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="РаботыСостояниеПросмотраКонтекстноеМеню" id="126"/>
+				<ExtendedTooltip name="РаботыСостояниеПросмотраРасширеннаяПодсказка" id="127"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="РаботыУправлениеПоиском" id="128">
+				<AdditionSource>
+					<Item>Работы</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="РаботыУправлениеПоискомКонтекстноеМеню" id="129"/>
+				<ExtendedTooltip name="РаботыУправлениеПоискомРасширеннаяПодсказка" id="130"/>
+			</SearchControlAddition>
+			<Events>
+				<Event name="OnChange">РаботыПриИзменении</Event>
+			</Events>
+			<ChildItems>
+				<InputField name="РаботыУслуга" id="30">
+					<DataPath>Объект.Работы.Услуга</DataPath>
+					<ContextMenu name="РаботыУслугаКонтекстноеМеню" id="131"/>
+					<ExtendedTooltip name="РаботыУслугаРасширеннаяПодсказка" id="132"/>
+					<Events>
+						<Event name="OnChange">УслугаПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="РаботыКоличество" id="31">
+					<DataPath>Объект.Работы.Количество</DataPath>
+					<ContextMenu name="РаботыКоличествоКонтекстноеМеню" id="133"/>
+					<ExtendedTooltip name="РаботыКоличествоРасширеннаяПодсказка" id="134"/>
+					<Events>
+						<Event name="OnChange">Пересчитать</Event>
+					</Events>
+				</InputField>
+				<InputField name="РаботыЦена" id="32">
+					<DataPath>Объект.Работы.Цена</DataPath>
+					<ContextMenu name="РаботыЦенаКонтекстноеМеню" id="135"/>
+					<ExtendedTooltip name="РаботыЦенаРасширеннаяПодсказка" id="136"/>
+					<Events>
+						<Event name="OnChange">Пересчитать</Event>
+					</Events>
+				</InputField>
+				<InputField name="РаботыСумма" id="33">
+					<DataPath>Объект.Работы.Сумма</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<ContextMenu name="РаботыСуммаКонтекстноеМеню" id="137"/>
+					<ExtendedTooltip name="РаботыСуммаРасширеннаяПодсказка" id="138"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+		<InputField name="Итого" id="6">
+			<DataPath>Объект.Итого</DataPath>
+			<ReadOnly>true</ReadOnly>
+			<ContextMenu name="ИтогоКонтекстноеМеню" id="139"/>
+			<ExtendedTooltip name="ИтогоРасширеннаяПодсказка" id="140"/>
+		</InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.ВыполнениеРемонта</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ЗакончитьРемонт" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Завершить ремонт</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ЗакончитьРемонт</Action>
+		</Command>
+		<Command name="СохранитьЧерновик" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить черновик</v8:content>
+				</v8:item>
+			</Title>
+			<Action>СохранитьЧерновик</Action>
+		</Command>
+		<Command name="ОтменитьРемонт" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отменить проведение</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ОтменитьРемонт</Action>
+		</Command>
+		<Command name="Акт" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Акт выполненных работ</v8:content>
+				</v8:item>
+			</Title>
+			<Action>Акт</Action>
+		</Command>
+	</Commands>
+</Form>

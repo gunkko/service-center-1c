@@ -1,0 +1,106 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
+	<ConfigVersions>
+		<Metadata name="Catalog.ВидыТехники" id="54578593-d701-5572-aad1-29fd1e03fc95" configVersion="d64df0958c6c0a46b5f3c42b4f98cc5300000000"/>
+		<Metadata name="Catalog.Клиенты" id="e77093f5-3fe4-5525-aa16-cb57d2cbe8d0" configVersion="3beaffd0bbf40641a329a1e26a20d0aa00000000">
+			<Metadata name="Catalog.Клиенты.Attribute.ЭлектроннаяПочта" id="4af8abba-b700-53f1-afcc-02ebbc948bad"/>
+			<Metadata name="Catalog.Клиенты.Attribute.Телефон" id="d3fb0b72-6dd8-5747-adb7-6ec14608961d"/>
+		</Metadata>
+		<Metadata name="Catalog.Сотрудники" id="0a11b272-628f-56a4-88c9-1fa9c90ed05d" configVersion="e53a2c7ab665e0479f64bcbb102253a500000000">
+			<Metadata name="Catalog.Сотрудники.Attribute.Должность" id="73818a02-ae32-54f2-9af5-f2a76fd9e926"/>
+			<Metadata name="Catalog.Сотрудники.Attribute.ИмяВхода" id="ac773372-b94f-5b30-a999-c9b720071cf8"/>
+		</Metadata>
+		<Metadata name="Catalog.Сотрудники.ObjectModule" id="0a11b272-628f-56a4-88c9-1fa9c90ed05d.0" configVersion="9abf81409b0651498cccd67595dc5f0f00000000"/>
+		<Metadata name="Catalog.Услуги" id="aa0970da-50d1-5b45-8e97-0896632fdec3" configVersion="e90cffb958796043829b76de53f377c100000000">
+			<Metadata name="Catalog.Услуги.Attribute.БазоваяСтоимость" id="6abc8969-8145-5cdc-a899-642b8636355d"/>
+		</Metadata>
+		<Metadata name="CommonModule.ОперацииЗаявки" id="0c8f8533-2236-5b1b-adad-7c859a19f8ca" configVersion="49e4c0780b77274cb24c62615bb4f3df00000000"/>
+		<Metadata name="CommonModule.ОперацииЗаявки.Module" id="0c8f8533-2236-5b1b-adad-7c859a19f8ca.0" configVersion="cfb199b9ea2ef243bd1c92badda7e18d00000000"/>
+		<Metadata name="CommonModule.ПечатьИОтчеты" id="a5fe3139-6112-59f0-a18f-f556cf1291fe" configVersion="d4980ac3ec17a2468df433268486fec400000000"/>
+		<Metadata name="CommonModule.ПечатьИОтчеты.Module" id="a5fe3139-6112-59f0-a18f-f556cf1291fe.0" configVersion="c5ecfe6176dfd241aa59bb6bad0e611900000000"/>
+		<Metadata name="CommonModule.РемонтСервер" id="c4193c37-b6ff-54df-b876-d7bc7f69f430" configVersion="ac43e2a6b8629e48ae462c93c2e94bc700000000"/>
+		<Metadata name="CommonModule.РемонтСервер.Module" id="c4193c37-b6ff-54df-b876-d7bc7f69f430.0" configVersion="1ec2918a0fc9a64fa951ec7530ad12f200000000"/>
+		<Metadata name="Configuration.СервисныйЦентр" id="c879277c-d094-43b1-b3d3-3ca1ecd37a63" configVersion="45f6812475e1fa418c6619ea62d7618a00000000"/>
+		<Metadata name="Configuration.СервисныйЦентр.ManagedApplicationModule" id="60e82e46-5d68-43b3-a01c-cbca97593588.6" configVersion="f45b63aeadcf1543a9412e36ebcaf75600000000"/>
+		<Metadata name="Configuration.СервисныйЦентр.SessionModule" id="60e82e46-5d68-43b3-a01c-cbca97593588.7" configVersion="c735909e11663341a7f3b2c89373179300000000"/>
+		<Metadata name="Document.ВыдачаТехники" id="b4948ec3-9a0a-5b52-89f9-71b478b16865" configVersion="d64fcefe0f2ca3448299a5bec39d73ab00000000">
+			<Metadata name="Document.ВыдачаТехники.Attribute.Заявка" id="3221671d-bf61-585a-ac24-23465ed2c37f"/>
+			<Metadata name="Document.ВыдачаТехники.Attribute.Стоимость" id="d53a431e-3449-537e-9bb8-47c4d70dccf5"/>
+		</Metadata>
+		<Metadata name="Document.ВыдачаТехники.Form.ФормаДокумента" id="e0006617-b422-5442-84fd-af3fabd8ff90" configVersion="a941a0f1c917dc4aacf6b912143cffd600000000"/>
+		<Metadata name="Document.ВыдачаТехники.Form.ФормаДокумента.Form" id="e0006617-b422-5442-84fd-af3fabd8ff90.0" configVersion="b81247a88b524349a60b797049099e0600000000"/>
+		<Metadata name="Document.ВыдачаТехники.ObjectModule" id="b4948ec3-9a0a-5b52-89f9-71b478b16865.0" configVersion="3507752f3172284b9c33bd9583e5bd3e00000000"/>
+		<Metadata name="Document.ВыполнениеРемонта" id="50b4e92e-9330-50f4-86af-b41cb4106630" configVersion="dca814455524374481beb40b0e73b7ad00000000">
+			<Metadata name="Document.ВыполнениеРемонта.TabularSection.Работы.Attribute.Сумма" id="0783e64f-dfda-5ee0-bb01-722b5f8de176"/>
+			<Metadata name="Document.ВыполнениеРемонта.Attribute.Мастер" id="20d1ac3b-deb5-5729-a3b1-0ebf760aeb67"/>
+			<Metadata name="Document.ВыполнениеРемонта.TabularSection.Работы.Attribute.Количество" id="230a5fca-268e-5a50-9f80-7fc9595f89eb"/>
+			<Metadata name="Document.ВыполнениеРемонта.Attribute.Диагностика" id="55fdb538-a457-586f-8d39-bd1a82184356"/>
+			<Metadata name="Document.ВыполнениеРемонта.TabularSection.Работы" id="5c17d5f4-fc72-5ebe-825c-3c3074a144df"/>
+			<Metadata name="Document.ВыполнениеРемонта.TabularSection.Работы.Attribute.Цена" id="61cd10a2-2685-53b3-ac32-5b1b21ab3bbd"/>
+			<Metadata name="Document.ВыполнениеРемонта.TabularSection.Работы.Attribute.Услуга" id="c93416ce-f88b-59f3-9ef9-b6346a4e58f9"/>
+			<Metadata name="Document.ВыполнениеРемонта.Attribute.Заявка" id="e0f83b06-2b67-5083-8060-988797804b38"/>
+			<Metadata name="Document.ВыполнениеРемонта.Attribute.Итого" id="f535e12e-2108-5241-b7c2-a6718146a5b4"/>
+		</Metadata>
+		<Metadata name="Document.ВыполнениеРемонта.Form.ФормаДокумента" id="af77f968-b057-532b-ac44-ea900d555454" configVersion="0e57752cf352ee448f34e8be897c23bc00000000"/>
+		<Metadata name="Document.ВыполнениеРемонта.Form.ФормаДокумента.Form" id="af77f968-b057-532b-ac44-ea900d555454.0" configVersion="068da0f94bc1dd4e8416763415040df900000000"/>
+		<Metadata name="Document.ВыполнениеРемонта.ObjectModule" id="50b4e92e-9330-50f4-86af-b41cb4106630.0" configVersion="2b4a9b6e1cd1844ebd131930976dca1b00000000"/>
+		<Metadata name="Document.ЗаявкаНаРемонт" id="6acd7d30-bf92-5553-85f8-27891649fc69" configVersion="434864092cb6af4a96c33f7d51d2368600000000">
+			<Metadata name="Document.ЗаявкаНаРемонт.Attribute.Комплектность" id="640922ef-4819-5fc3-90b3-1a899f768bff"/>
+			<Metadata name="Document.ЗаявкаНаРемонт.Attribute.ВидимыеПовреждения" id="64de9aed-2327-50a0-9820-a70bc905d16b"/>
+			<Metadata name="Document.ЗаявкаНаРемонт.Attribute.Клиент" id="66030240-0a09-57cc-a463-ce6ee3e536fe"/>
+			<Metadata name="Document.ЗаявкаНаРемонт.Attribute.Статус" id="74aea27d-c4c3-5ad6-a7bb-07d16c6374b9"/>
+			<Metadata name="Document.ЗаявкаНаРемонт.Attribute.Неисправность" id="b7ae366d-ce0c-5f7a-8c7c-24016fae738b"/>
+			<Metadata name="Document.ЗаявкаНаРемонт.Attribute.ПричинаОтмены" id="b7b47f31-8473-5221-9561-096f84a65dbd"/>
+			<Metadata name="Document.ЗаявкаНаРемонт.Attribute.СерийныйНомер" id="bcc80e4a-9123-5c4d-ac28-1e85b91a7a67"/>
+			<Metadata name="Document.ЗаявкаНаРемонт.Attribute.ВидТехники" id="c5beded2-c8dd-5ad0-9aac-5807284f26b2"/>
+			<Metadata name="Document.ЗаявкаНаРемонт.Attribute.Мастер" id="c881702b-a6aa-511b-b40e-8ff2c21dcfe0"/>
+			<Metadata name="Document.ЗаявкаНаРемонт.Attribute.ПлановаяДата" id="cd4a84f9-74c6-5d35-aa2d-53180b60e05f"/>
+			<Metadata name="Document.ЗаявкаНаРемонт.Attribute.Производитель" id="cf3b9cd0-c16c-5d6d-8e64-11cef4902d45"/>
+			<Metadata name="Document.ЗаявкаНаРемонт.Attribute.Модель" id="de0abf6e-fc7b-50b9-8edb-3ae85c63ca5b"/>
+		</Metadata>
+		<Metadata name="Document.ЗаявкаНаРемонт.Form.ФормаДокумента" id="9e5edc4e-3aeb-53bb-869b-a6a34b91527d" configVersion="71a16ec142914345a2baa5aec44130aa00000000"/>
+		<Metadata name="Document.ЗаявкаНаРемонт.Form.ФормаДокумента.Form" id="9e5edc4e-3aeb-53bb-869b-a6a34b91527d.0" configVersion="31d520d55ba510488995d4c3249be49c00000000"/>
+		<Metadata name="Document.ЗаявкаНаРемонт.Form.ФормаСписка" id="56639642-3e15-5c6a-bda9-5532aff93465" configVersion="e3a4e45c50087846a40ea58c9811485e00000000"/>
+		<Metadata name="Document.ЗаявкаНаРемонт.Form.ФормаСписка.Form" id="56639642-3e15-5c6a-bda9-5532aff93465.0" configVersion="580240b2b9446d4d9bc46eea128ae70100000000"/>
+		<Metadata name="Document.ЗаявкаНаРемонт.ObjectModule" id="6acd7d30-bf92-5553-85f8-27891649fc69.0" configVersion="3bfb3372b55ea549817f15099999bd2300000000"/>
+		<Metadata name="Enum.СтатусыЗаявок" id="84cb3f29-9025-502f-9871-075230873180" configVersion="cdc9ebff68e7904ba7d9a23ccf9c065600000000">
+			<Metadata name="Enum.СтатусыЗаявок.EnumValue.ВРемонте" id="127a7286-50a5-5df6-9134-d5a7f24bff8f"/>
+			<Metadata name="Enum.СтатусыЗаявок.EnumValue.Принята" id="1f9cf334-7d4a-56b7-90b2-8f35e417f703"/>
+			<Metadata name="Enum.СтатусыЗаявок.EnumValue.Отменена" id="36a81026-e9b8-59d8-876b-543d019eb006"/>
+			<Metadata name="Enum.СтатусыЗаявок.EnumValue.НаДиагностике" id="4d23d131-2136-5712-b773-ab6a61850845"/>
+			<Metadata name="Enum.СтатусыЗаявок.EnumValue.ГотоваКВыдаче" id="b8008610-b537-51b0-91e9-92cd9a23ca2e"/>
+			<Metadata name="Enum.СтатусыЗаявок.EnumValue.Выдана" id="edc1fd31-2135-5fd9-bc42-38e2e41689d4"/>
+		</Metadata>
+		<Metadata name="InformationRegister.ИсторияСтатусов" id="c8e415e8-ffaf-50f0-8fbf-ec43484bedf8" configVersion="4cb201552615b84d9ccac49fab8fd35a00000000">
+			<Metadata name="InformationRegister.ИсторияСтатусов.Dimension.Шаг" id="0047252c-f1ba-50ab-b057-e3809e860ae1"/>
+			<Metadata name="InformationRegister.ИсторияСтатусов.Resource.Статус" id="42dbee14-e4b6-5d5d-ab37-0a3bb81c0003"/>
+			<Metadata name="InformationRegister.ИсторияСтатусов.Resource.Момент" id="6a55eebc-4f10-59a1-98b8-8841928e0f77"/>
+			<Metadata name="InformationRegister.ИсторияСтатусов.Dimension.Заявка" id="b5a8de0c-88b8-5055-a53f-7052d8c26195"/>
+			<Metadata name="InformationRegister.ИсторияСтатусов.Resource.Пользователь" id="b75ac3bb-59a8-56c4-9e95-40f69f89a5b6"/>
+			<Metadata name="InformationRegister.ИсторияСтатусов.Resource.Основание" id="f21b6790-6d71-52fa-af79-87ca560f1e64"/>
+		</Metadata>
+		<Metadata name="Language.Русский" id="f57b07c0-be40-41c1-b4a5-c5b0722c7349" configVersion="47288f1f44d74e4387a62fb7406b776300000000"/>
+		<Metadata name="Report.ВыполненныеРемонты" id="aca6673a-a808-5d5a-9718-a873178fc8a3" configVersion="20445f7f0621874d8cbf5db0da858cf500000000"/>
+		<Metadata name="Report.ВыполненныеРемонты.Form.ФормаОтчета" id="af53392f-7134-5e56-bbf7-dfdfc65d932b" configVersion="24fdf4a2ce5b864c96f15495c757cee000000000"/>
+		<Metadata name="Report.ВыполненныеРемонты.Form.ФормаОтчета.Form" id="af53392f-7134-5e56-bbf7-dfdfc65d932b.0" configVersion="25d8fd607abc2f4287b3783b957d50ab00000000"/>
+		<Metadata name="Report.ЗагрузкаМастеров" id="380aa959-212a-5ce5-94c5-b478b7223cc5" configVersion="de5c82aff93a044fb96cc69adc5fb0dc00000000"/>
+		<Metadata name="Report.ЗагрузкаМастеров.Form.ФормаОтчета" id="bc8f907c-e618-50ed-8367-4cfe6a38c845" configVersion="b2c2db04b64443459667b7b5539771b300000000"/>
+		<Metadata name="Report.ЗагрузкаМастеров.Form.ФормаОтчета.Form" id="bc8f907c-e618-50ed-8367-4cfe6a38c845.0" configVersion="3d067147e0d97c45a147fb5732901e4400000000"/>
+		<Metadata name="Report.ЗаявкиПоСтатусам" id="34b3996a-383f-5ffa-8bb7-660dbe184080" configVersion="1bd391db7797bd41b38135c1755652de00000000"/>
+		<Metadata name="Report.ЗаявкиПоСтатусам.Form.ФормаОтчета" id="6741ea13-e54a-5289-8b90-3f204656ba7d" configVersion="5772dff1493b3340b742f2f5ee31a8e400000000"/>
+		<Metadata name="Report.ЗаявкиПоСтатусам.Form.ФормаОтчета.Form" id="6741ea13-e54a-5289-8b90-3f204656ba7d.0" configVersion="b9f4f8e26e4c724d81a4453a3043f0e200000000"/>
+		<Metadata name="Report.ПросроченныеЗаявки" id="0bb7382d-6ad3-569d-8ee6-69c39db90043" configVersion="84556ad39fe1ce4e987559f9c688afe200000000"/>
+		<Metadata name="Report.ПросроченныеЗаявки.Form.ФормаОтчета" id="8e93b56a-2d6e-53e5-9be4-4c8ca5e565f0" configVersion="de9816121829d04e866872e5b2396af700000000"/>
+		<Metadata name="Report.ПросроченныеЗаявки.Form.ФормаОтчета.Form" id="8e93b56a-2d6e-53e5-9be4-4c8ca5e565f0.0" configVersion="7aba7a772a606e4c87a8634104d805b800000000"/>
+		<Metadata name="Role.Администратор" id="c2034370-d3be-5f6e-9c14-83e76de731ab" configVersion="1668feaf4622b74e836ff145b3a6a4ac00000000"/>
+		<Metadata name="Role.Администратор.Rights" id="c2034370-d3be-5f6e-9c14-83e76de731ab.0" configVersion="d86f53140b20364d8e43f07ec0bb4c9e00000000"/>
+		<Metadata name="Role.Мастер" id="1ad02ea7-c1a3-5955-862a-e6c7a5b3f25e" configVersion="531556ed24d2154c953ef88f43d5e2c800000000"/>
+		<Metadata name="Role.Мастер.Rights" id="1ad02ea7-c1a3-5955-862a-e6c7a5b3f25e.0" configVersion="72bbf289c1d7b646adfda41a099dc9da00000000"/>
+		<Metadata name="Role.Руководитель" id="9084e802-addd-52ec-976b-c3f9fa9ef024" configVersion="e3891c1ec06b2a46adefb4b77c5e036100000000"/>
+		<Metadata name="Role.Руководитель.Rights" id="9084e802-addd-52ec-976b-c3f9fa9ef024.0" configVersion="b7c338bd3fde96449065dc05b2ac5a5600000000"/>
+		<Metadata name="SessionParameter.ТекущийМастер" id="4c5be1ef-056f-5d32-bb11-93448194db79" configVersion="d127ee99ae35794986580161692b918700000000"/>
+		<Metadata name="Subsystem.Отчеты" id="6decdde4-4870-55fb-bddf-ac7373cc3876" configVersion="283e8b4748f9fe4084f6b71cadeaf39600000000"/>
+		<Metadata name="Subsystem.ПриемИРемонт" id="10701c73-fa27-5f69-ab39-1b96651428a5" configVersion="d147d722898f1742b62192a53974fd8100000000"/>
+		<Metadata name="Subsystem.Справочники" id="0fb22560-5dd5-5d34-af68-7c79d3e9abde" configVersion="b0d2d89675ee924f87b731c315b571dc00000000"/>
+	</ConfigVersions>
+</ConfigDumpInfo>

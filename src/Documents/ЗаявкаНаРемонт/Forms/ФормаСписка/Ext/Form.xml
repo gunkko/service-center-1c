@@ -1,0 +1,316 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="КнопкаПрименитьОтбор" id="100">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ПрименитьОтбор</CommandName>
+				<ExtendedTooltip name="КнопкаПрименитьОтборРасширеннаяПодсказка" id="102"/>
+			</Button>
+			<Button name="КнопкаСброситьОтбор" id="101">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.СброситьОтбор</CommandName>
+				<ExtendedTooltip name="КнопкаСброситьОтборРасширеннаяПодсказка" id="103"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<ChildItems>
+		<UsualGroup name="КлючиПоиска" id="10">
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="КлючиПоискаРасширеннаяПодсказка" id="104"/>
+			<ChildItems>
+				<InputField name="НомерЗаявки" id="20">
+					<DataPath>НомерЗаявки</DataPath>
+					<ContextMenu name="НомерЗаявкиКонтекстноеМеню" id="105"/>
+					<ExtendedTooltip name="НомерЗаявкиРасширеннаяПодсказка" id="106"/>
+					<Events>
+						<Event name="OnChange">ИзмененОтбор</Event>
+					</Events>
+				</InputField>
+				<InputField name="Покупатель" id="21">
+					<DataPath>Покупатель</DataPath>
+					<ContextMenu name="ПокупательКонтекстноеМеню" id="107"/>
+					<ExtendedTooltip name="ПокупательРасширеннаяПодсказка" id="108"/>
+					<Events>
+						<Event name="OnChange">ИзмененОтбор</Event>
+					</Events>
+				</InputField>
+				<InputField name="СерияУстройства" id="22">
+					<DataPath>СерияУстройства</DataPath>
+					<ContextMenu name="СерияУстройстваКонтекстноеМеню" id="109"/>
+					<ExtendedTooltip name="СерияУстройстваРасширеннаяПодсказка" id="110"/>
+					<Events>
+						<Event name="OnChange">ИзмененОтбор</Event>
+					</Events>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ПараметрыОтбора" id="11">
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ПараметрыОтбораРасширеннаяПодсказка" id="111"/>
+			<ChildItems>
+				<InputField name="Этап" id="23">
+					<DataPath>Этап</DataPath>
+					<ContextMenu name="ЭтапКонтекстноеМеню" id="112"/>
+					<ExtendedTooltip name="ЭтапРасширеннаяПодсказка" id="113"/>
+					<Events>
+						<Event name="OnChange">ИзмененОтбор</Event>
+					</Events>
+				</InputField>
+				<InputField name="Исполнитель" id="24">
+					<DataPath>Исполнитель</DataPath>
+					<ContextMenu name="ИсполнительКонтекстноеМеню" id="114"/>
+					<ExtendedTooltip name="ИсполнительРасширеннаяПодсказка" id="115"/>
+					<Events>
+						<Event name="OnChange">ИзмененОтбор</Event>
+					</Events>
+				</InputField>
+				<InputField name="ДатаС" id="25">
+					<DataPath>ДатаС</DataPath>
+					<ContextMenu name="ДатаСКонтекстноеМеню" id="116"/>
+					<ExtendedTooltip name="ДатаСРасширеннаяПодсказка" id="117"/>
+					<Events>
+						<Event name="OnChange">ИзмененОтбор</Event>
+					</Events>
+				</InputField>
+				<InputField name="ДатаПо" id="26">
+					<DataPath>ДатаПо</DataPath>
+					<ContextMenu name="ДатаПоКонтекстноеМеню" id="118"/>
+					<ExtendedTooltip name="ДатаПоРасширеннаяПодсказка" id="119"/>
+					<Events>
+						<Event name="OnChange">ИзмененОтбор</Event>
+					</Events>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<Table name="Список" id="12">
+			<Representation>List</Representation>
+			<CommandBarLocation>None</CommandBarLocation>
+			<DataPath>Список</DataPath>
+			<AutoRefresh>false</AutoRefresh>
+			<AutoRefreshPeriod>60</AutoRefreshPeriod>
+			<Period>
+				<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+				<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+				<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+			</Period>
+			<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+			<RestoreCurrentRow>false</RestoreCurrentRow>
+			<TopLevelParent xsi:nil="true"/>
+			<ShowRoot>true</ShowRoot>
+			<AllowRootChoice>false</AllowRootChoice>
+			<UpdateOnDataChange>Auto</UpdateOnDataChange>
+			<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+			<ContextMenu name="СписокКонтекстноеМеню" id="120"/>
+			<AutoCommandBar name="ПанельСписка" id="13"/>
+			<ExtendedTooltip name="СписокРасширеннаяПодсказка" id="121"/>
+			<SearchStringAddition name="СписокСтрокаПоиска" id="122">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокСтрокаПоискаКонтекстноеМеню" id="123"/>
+				<ExtendedTooltip name="СписокСтрокаПоискаРасширеннаяПодсказка" id="124"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="СписокСостояниеПросмотра" id="125">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокСостояниеПросмотраКонтекстноеМеню" id="126"/>
+				<ExtendedTooltip name="СписокСостояниеПросмотраРасширеннаяПодсказка" id="127"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="СписокУправлениеПоиском" id="128">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокУправлениеПоискомКонтекстноеМеню" id="129"/>
+				<ExtendedTooltip name="СписокУправлениеПоискомРасширеннаяПодсказка" id="130"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<InputField name="СписокНомер" id="40">
+					<DataPath>Список.Number</DataPath>
+					<Width>10</Width>
+					<ContextMenu name="СписокНомерКонтекстноеМеню" id="131"/>
+					<ExtendedTooltip name="СписокНомерРасширеннаяПодсказка" id="132"/>
+				</InputField>
+				<InputField name="СписокДата" id="41">
+					<DataPath>Список.Date</DataPath>
+					<Width>18</Width>
+					<ContextMenu name="СписокДатаКонтекстноеМеню" id="133"/>
+					<ExtendedTooltip name="СписокДатаРасширеннаяПодсказка" id="134"/>
+				</InputField>
+				<InputField name="СписокСтатус" id="42">
+					<DataPath>Список.Статус</DataPath>
+					<Width>16</Width>
+					<ContextMenu name="СписокСтатусКонтекстноеМеню" id="135"/>
+					<ExtendedTooltip name="СписокСтатусРасширеннаяПодсказка" id="136"/>
+				</InputField>
+				<InputField name="СписокКлиент" id="43">
+					<DataPath>Список.Клиент</DataPath>
+					<Width>23</Width>
+					<ContextMenu name="СписокКлиентКонтекстноеМеню" id="137"/>
+					<ExtendedTooltip name="СписокКлиентРасширеннаяПодсказка" id="138"/>
+				</InputField>
+				<InputField name="СписокМастер" id="44">
+					<DataPath>Список.Мастер</DataPath>
+					<Width>22</Width>
+					<ContextMenu name="СписокМастерКонтекстноеМеню" id="139"/>
+					<ExtendedTooltip name="СписокМастерРасширеннаяПодсказка" id="140"/>
+				</InputField>
+				<InputField name="СписокПлановаяДата" id="45">
+					<DataPath>Список.ПлановаяДата</DataPath>
+					<Width>12</Width>
+					<ContextMenu name="СписокПлановаяДатаКонтекстноеМеню" id="141"/>
+					<ExtendedTooltip name="СписокПлановаяДатаРасширеннаяПодсказка" id="142"/>
+				</InputField>
+				<InputField name="СписокВидТехники" id="46">
+					<DataPath>Список.ВидТехники</DataPath>
+					<Width>16</Width>
+					<ContextMenu name="СписокВидТехникиКонтекстноеМеню" id="143"/>
+					<ExtendedTooltip name="СписокВидТехникиРасширеннаяПодсказка" id="144"/>
+				</InputField>
+				<InputField name="СписокМодель" id="47">
+					<DataPath>Список.Модель</DataPath>
+					<Width>15</Width>
+					<ContextMenu name="СписокМодельКонтекстноеМеню" id="145"/>
+					<ExtendedTooltip name="СписокМодельРасширеннаяПодсказка" id="146"/>
+				</InputField>
+				<InputField name="СписокСерийныйНомер" id="48">
+					<DataPath>Список.СерийныйНомер</DataPath>
+					<Width>15</Width>
+					<ContextMenu name="СписокСерийныйНомерКонтекстноеМеню" id="147"/>
+					<ExtendedTooltip name="СписокСерийныйНомерРасширеннаяПодсказка" id="148"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Список" id="1">
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>false</ManualQuery>
+				<DynamicDataRead>true</DynamicDataRead>
+				<MainTable>Document.ЗаявкаНаРемонт</MainTable>
+				<ListSettings/>
+			</Settings>
+		</Attribute>
+		<Attribute name="НомерЗаявки" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>№ заявки</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>9</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Покупатель" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Клиент</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Клиенты</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СерияУстройства" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Серийный номер</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>70</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Этап" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Статус</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:EnumRef.СтатусыЗаявок</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Исполнитель" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Мастер</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Сотрудники</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ДатаС" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>С</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>Date</v8:DateFractions>
+				</v8:DateQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ДатаПо" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>По</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>Date</v8:DateFractions>
+				</v8:DateQualifiers>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ПрименитьОтбор" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Применить отбор</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ПрименитьОтбор</Action>
+		</Command>
+		<Command name="СброситьОтбор" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сбросить отбор</v8:content>
+				</v8:item>
+			</Title>
+			<Action>СброситьОтбор</Action>
+		</Command>
+	</Commands>
+</Form>
